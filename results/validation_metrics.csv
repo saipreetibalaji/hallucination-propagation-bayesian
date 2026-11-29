@@ -1,0 +1,3 @@
+split,condition,n_question_chains,n_transitions,multiclass_brier,multiclass_log_loss,argmax_accuracy
+validation,independent,45,90,0.5653076993918307,0.9195698197341444,0.5555555555555556
+validation,dependent,45,90,0.6444664116442373,1.0710315465004676,0.4666666666666667
